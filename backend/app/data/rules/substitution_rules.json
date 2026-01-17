@@ -1,0 +1,47 @@
+[
+    {
+        "id": "rule_no_alcohol",
+        "constraint": "no_alcohol",
+        "target_role": "removes-odor",
+        "action": "replace",
+        "replacement": "ginger_water",
+        "impact": "Less aroma, cleaner taste.",
+        "step_modifications": [
+            {
+                "action": "modify_param",
+                "param": "time_s",
+                "value_change": 0,
+                "note": "Ginger water cooks same as wine."
+            }
+        ]
+    },
+    {
+        "id": "rule_low_salt",
+        "constraint": "low_salt",
+        "target_ingredient": "soy_sauce",
+        "action": "reduce_or_replace",
+        "replacement": "low_sodium_soy_sauce",
+        "impact": "Less salty, similar color.",
+        "step_modifications": []
+    },
+    {
+        "id": "rule_pork_to_chicken",
+        "source_ingredient": "pork",
+        "target_ingredient": "chicken_breast",
+        "impact": "Texture will be drier if overcooked.",
+        "step_modifications": [
+            {
+                "action": "modify_param",
+                "param": "time_s",
+                "factor": 0.8,
+                "note": "Chicken breast cooks faster than pork."
+            },
+            {
+                "action": "modify_param",
+                "param": "reverse",
+                "value": true,
+                "note": "Always reverse for chicken to avoid shredding."
+            }
+        ]
+    }
+]

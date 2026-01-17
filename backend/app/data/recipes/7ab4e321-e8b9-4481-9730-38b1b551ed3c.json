@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "title": "Test Recipe",
+    "servings": null,
+    "source": null,
+    "language": "zh"
+  },
+  "ingredients": [
+    {
+      "name": "Water",
+      "quantity": null,
+      "unit": "",
+      "notes": null,
+      "role": "unknown",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_index": 1,
+      "action": "base",
+      "description": "Boil water",
+      "ingredients": [],
+      "tm_params": null,
+      "time_estimate_s": null,
+      "risk_flags": [],
+      "tips": null
+    }
+  ],
+  "total_time_s": null,
+  "difficulty": null
+}

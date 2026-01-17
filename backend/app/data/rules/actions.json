@@ -1,0 +1,63 @@
+{
+    "saute": {
+        "default": {
+            "temp_c": 120,
+            "speed": "spoon",
+            "reverse": true,
+            "lid": true,
+            "measuring_cup": false
+        },
+        "high_temp": {
+            "temp_c": 160,
+             "speed": "spoon",
+             "reverse": true
+        }
+    },
+    "chop": {
+        "default": {
+            "time_s": 5,
+            "speed": 5,
+            "reverse": false
+        },
+        "fine": {
+             "time_s": 10,
+             "speed": 7
+        }
+    },
+    "steam": {
+        "default": {
+            "temp_c": 121, 
+            "speed": 1,
+            "reverse": false,
+            "time_s": 1200
+        }
+    },
+    "knead": {
+         "default": {
+             "speed": "dough",
+             "time_s": 120,
+             "temp_c": 0
+         }
+    },
+    "emulsify": {
+        "default": {
+          "speed": 4,
+          "time_s": 60,
+          "butterfly": true
+        }
+    },
+    "blend": {
+        "default": {
+          "speed": 10,
+          "time_s": 30
+        }
+    },
+    "slow_cook": {
+         "default": {
+           "speed": "spoon",
+           "temp_c": 95,
+           "time_s": 3600,
+           "reverse": true
+         }
+    }
+}

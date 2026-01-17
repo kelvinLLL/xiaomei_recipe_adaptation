@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "title": "豆角炒肉丝",
+    "servings": null,
+    "source": null,
+    "language": "zh"
+  },
+  "ingredients": [
+    {
+      "name": "四季豆",
+      "quantity": 350.0,
+      "unit": "g",
+      "notes": null,
+      "role": "main",
+      "is_optional": false
+    },
+    {
+      "name": "瘦肉丝",
+      "quantity": 100.0,
+      "unit": "g",
+      "notes": null,
+      "role": "main",
+      "is_optional": false
+    },
+    {
+      "name": "大蒜",
+      "quantity": 5.0,
+      "unit": "pc",
+      "notes": "可多可少",
+      "role": "seasoning",
+      "is_optional": true
+    },
+    {
+      "name": "干辣椒",
+      "quantity": 3.0,
+      "unit": "pc",
+      "notes": "可多可少",
+      "role": "seasoning",
+      "is_optional": true
+    },
+    {
+      "name": "花椒",
+      "quantity": 10.0,
+      "unit": "pc",
+      "notes": "可多可少",
+      "role": "seasoning",
+      "is_optional": true
+    },
+    {
+      "name": "食用油",
+      "quantity": null,
+      "unit": "适量",
+      "notes": "用于腌肉和炒菜",
+      "role": "seasoning",
+      "is_optional": false
+    },
+    {
+      "name": "老抽",
+      "quantity": null,
+      "unit": "少量",
+      "notes": "用于腌肉",
+      "role": "seasoning",
+      "is_optional": false
+    },
+    {
+      "name": "淀粉",
+      "quantity": null,
+      "unit": "少量",
+      "notes": "用于腌肉",
+      "role": "seasoning",
+      "is_optional": false
+    },
+    {
+      "name": "食盐",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "notes": "用于炒菜",
+      "role": "seasoning",
+      "is_optional": false
+    },
+    {
+      "name": "生抽",
+      "quantity": 1.0,
+      "unit": "tbsp",
+      "notes": "用于炒菜",
+      "role": "seasoning",
+      "is_optional": false
+    },
+    {
+      "name": "味精",
+      "quantity": 0.5,
+      "unit": "tsp",
+      "notes": "用于炒菜",
+      "role": "seasoning",
+      "is_optional": false
+    }
+  ],
+  "steps": [
+    {
+      "step_index": 1,
+      "action": "chop",
+      "description": "四季豆、瘦肉切丝备用。",
+      "ingredients": [
+        "四季豆",
+        "瘦肉丝"
+      ],
+      "tm_params": {
+        "temp_c": null,
+        "time_s": 5,
+        "speed": 5.0,
+        "reverse": false,
+        "lid": true,
+        "measuring_cup": true,
+        "butterfly": false
+      },
+      "time_estimate_s": null,
+      "risk_flags": [],
+      "tips": null
+    },
+    {
+      "step_index": 2,
+      "action": "cook",
+      "description": "起锅烧水，水开后加入盐和食用油，倒入切好的豆角丝焯水3分钟左右，捞出控干水分备用。",
+      "ingredients": [
+        "四季豆",
+        "食盐",
+        "食用油"
+      ],
+      "tm_params": null,
+      "time_estimate_s": 180,
+      "risk_flags": [],
+      "tips": null
+    },
+    {
+      "step_index": 3,
+      "action": "mix",
+      "description": "切好的肉丝中加入老抽、食用油、淀粉搅拌均匀，腌制10分钟左右。",
+      "ingredients": [
+        "瘦肉丝",
+        "老抽",
+        "食用油",
+        "淀粉"
+      ],
+      "tm_params": null,
+      "time_estimate_s": 600,
+      "risk_flags": [],
+      "tips": null
+    },
+    {
+      "step_index": 4,
+      "action": "saute",
+      "description": "重新起锅烧油，油热后倒入腌制好的肉丝翻炒，炒去水分和肉腥味。",
+      "ingredients": [
+        "瘦肉丝",
+        "食用油"
+      ],
+      "tm_params": {
+        "temp_c": 120,
+        "time_s": null,
+        "speed": "spoon",
+        "reverse": true,
+        "lid": true,
+        "measuring_cup": false,
+        "butterfly": false
+      },
+      "time_estimate_s": null,
+      "risk_flags": [],
+      "tips": null
+    },
+    {
+      "step_index": 5,
+      "action": "saute",
+      "description": "待锅中油变清亮后倒入蒜片、干辣椒和花椒，炒出香味。",
+      "ingredients": [
+        "大蒜",
+        "干辣椒",
+        "花椒"
+      ],
+      "tm_params": {
+        "temp_c": 120,
+        "time_s": null,
+        "speed": "spoon",
+        "reverse": true,
+        "lid": true,
+        "measuring_cup": false,
+        "butterfly": false
+      },
+      "time_estimate_s": null,
+      "risk_flags": [],
+      "tips": null
+    },
+    {
+      "step_index": 6,
+      "action": "saute",
+      "description": "倒入炒好水的豆角丝，加入食盐、生抽，大火翻炒1-2分钟，关火，加入味精翻拌均匀即可出锅。",
+      "ingredients": [
+        "四季豆",
+        "食盐",
+        "生抽",
+        "味精"
+      ],
+      "tm_params": {
+        "temp_c": 120,
+        "time_s": null,
+        "speed": "spoon",
+        "reverse": true,
+        "lid": true,
+        "measuring_cup": false,
+        "butterfly": false
+      },
+      "time_estimate_s": 120,
+      "risk_flags": [],
+      "tips": null
+    },
+    {
+      "step_index": 7,
+      "action": "rest",
+      "description": "美味的豆角炒肉丝完成。",
+      "ingredients": [],
+      "tm_params": null,
+      "time_estimate_s": null,
+      "risk_flags": [],
+      "tips": "四季豆没熟可能会中毒，不切丝的四季豆焯水时间略长，切丝后的会短一些，3分钟左右。如果担心四季豆没熟，建议适当增加焯水时间。"
+    }
+  ],
+  "total_time_s": null,
+  "difficulty": null
+}

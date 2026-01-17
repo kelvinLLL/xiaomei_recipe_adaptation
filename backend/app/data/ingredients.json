@@ -1,0 +1,44 @@
+[
+  {
+    "name": "pork",
+    "aliases": ["猪肉", "瘦肉", "里脊", "五花肉"],
+    "roles": ["protein-main", "umami"],
+    "substitutions": ["chicken_breast", "beef", "tofu_firm"]
+  },
+  {
+    "name": "chicken_breast",
+    "aliases": ["鸡胸肉", "鸡肉"],
+    "roles": ["protein-main"],
+    "substitutions": ["pork", "beef", "shrimp"]
+  },
+  {
+    "name": "soy_sauce",
+    "aliases": ["生抽", "酱油"],
+    "roles": ["salty", "umami", "liquid"],
+    "substitutions": ["salt", "oyster_sauce", "coconut_aminos"]
+  },
+  {
+    "name": "cooking_wine",
+    "aliases": ["料酒", "黄酒", "米酒"],
+    "roles": ["removes-odor", "aroma", "liquid"],
+    "substitutions": ["lemon_juice", "ginger_water", "water"]
+  },
+  {
+    "name": "sugar",
+    "aliases": ["糖", "白糖", "砂糖"],
+    "roles": ["sweet", "balance"],
+    "substitutions": ["honey", "xylitol", "nothing"]
+  },
+  {
+    "name": "chili",
+    "aliases": ["辣椒", "干辣椒", "小米辣"],
+    "roles": ["spicy", "aroma"],
+    "substitutions": ["paprika", "nothing"]
+  },
+  {
+    "name": "garlic",
+    "aliases": ["蒜", "大蒜", "蒜瓣"],
+    "roles": ["aroma", "spicy"],
+    "substitutions": ["garlic_powder", "onion", "nothing"]
+  }
+]
